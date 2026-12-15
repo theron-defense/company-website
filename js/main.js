@@ -707,6 +707,8 @@
     }
     viewport.addEventListener('pointerdown', function (e) {
       if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      // Pointer capture would retarget the click away from the link; let links be links.
+      if (e.target.closest && e.target.closest('a')) return;
       dragId = e.pointerId; dragX = e.clientX; vel = 0; lastMoveT = 0;
       try { viewport.setPointerCapture(dragId); } catch (err) {}
       viewport.classList.add('is-dragging');
