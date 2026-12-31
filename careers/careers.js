@@ -4,12 +4,6 @@
   var MAX_BYTES = 5 * 1024 * 1024;
 
   var COPY = {
-    '': {
-      blurb: '',
-      role: 'In your own words',
-      why: 'Do you want to defend the country and save lives? Does building a fully autonomous turret sound like the best job you could have?',
-      brag: 'Brag about yourself. What have you built, run or won that you still tell people about?'
-    },
     manufacturing: {
       blurb: 'You turn drawings into hardware that works in the field.',
       role: 'CNC machinist, welder, assembler',
@@ -40,6 +34,7 @@
   var button = document.getElementById('submit');
   var status = document.getElementById('form-status');
   var done = document.getElementById('careers-done');
+  var rest = document.getElementById('careers-rest');
   var started = Date.now();
   var f = {};
   ['org', 'role', 'name', 'email', 'why', 'brag', 'resume', 'company_url'].forEach(function (id) {
@@ -48,7 +43,12 @@
   document.getElementById('year').textContent = new Date().getFullYear();
 
   function applyCopy() {
-    var copy = COPY[f.org.value] || COPY[''];
+    var copy = COPY[f.org.value];
+    rest.hidden = !copy;
+    if (!copy) {
+      document.getElementById('org-hint').textContent = '';
+      return;
+    }
     document.querySelectorAll('[data-copy]').forEach(function (el) {
       el.textContent = copy[el.getAttribute('data-copy')];
     });

@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/styles.css?v=289">
-  <link rel="stylesheet" href="careers.css?v=1">
+  <link rel="stylesheet" href="careers.css?v=2">
 </head>
 <body class="bg-warm-light font-sans text-base leading-[1.6] text-ink antialiased">
   <header class="careers-header">
@@ -47,7 +47,7 @@
             <label for="org">Where do you fit?</label>
             <div class="select-wrap">
               <select id="org" name="org" required aria-describedby="org-hint org-error">
-                <option value="">Choose a team</option>
+                <option value="">Choose a team to start</option>
                 <option value="manufacturing">Manufacturing / Production</option>
                 <option value="engineering">Engineering</option>
                 <option value="operations">Operations / People</option>
@@ -57,6 +57,8 @@
             <p class="hint" id="org-hint" data-copy="blurb" aria-live="polite"></p>
             <p class="error" id="org-error"></p>
           </div>
+
+          <div id="careers-rest">
 
           <div class="field">
             <label for="role">What job do you want to do?</label>
@@ -105,6 +107,7 @@
 
           <button type="submit" id="submit">Send application</button>
           <p class="form-status" id="form-status" role="alert"></p>
+          </div>
         </form>
 
         <div class="careers-done" id="careers-done" tabindex="-1" hidden>
@@ -118,6 +121,6 @@
   </main>
 
   <footer class="careers-foot">&copy; <span id="year"></span> Theron. All rights reserved.</footer>
-  <script src="careers.js?v=1"></script>
+  <script src="careers.js?v=2"></script>
 </body>
 </html>
