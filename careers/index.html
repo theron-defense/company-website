@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Careers at Theron. Tell us the job you want to do.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light">
+  <title>Careers | Theron</title>
+  <link rel="icon" href="/assets/brand/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css?v=289">
+  <link rel="stylesheet" href="careers.css?v=1">
+</head>
+<body class="bg-warm-light font-sans text-base leading-[1.6] text-ink antialiased">
+  <header class="careers-header">
+    <a href="/" aria-label="Theron home"><img src="/assets/brand/logo-white.svg" alt="Theron" class="site-logo" width="158" height="73"></a>
+    <a href="/#contact" class="careers-contact">Contact</a>
+  </header>
+
+  <main>
+    <section class="careers-hero">
+      <div class="careers-hero-copy">
+        <div class="careers-bar" aria-hidden="true"></div>
+        <p class="eyebrow">Careers</p>
+        <h1>Build what brings people home.</h1>
+      </div>
+    </section>
+
+    <section class="careers-body">
+      <div class="careers-intro">
+        <p class="careers-lead">We hire selectively, mostly through agencies. But we always make room for exceptional people.</p>
+        <p>That means cracked engineers, fabricators and production hands who take pride in their work, sales talent with experience in the US or abroad, and people ops pros who keep a fast team running.</p>
+        <p>Don&rsquo;t wait for a job posting. Tell us what you want to do here.</p>
+        <dl class="careers-places">
+          <dt class="eyebrow">Where we work</dt>
+          <dd>San Francisco, California</dd>
+          <dd>Outside Reno, Nevada</dd>
+        </dl>
+      </div>
+
+      <div class="careers-panel">
+        <form id="careers-form" novalidate>
+          <div class="field">
+            <label for="org">Where do you fit?</label>
+            <div class="select-wrap">
+              <select id="org" name="org" required aria-describedby="org-hint org-error">
+                <option value="">Choose a team</option>
+                <option value="manufacturing">Manufacturing / Production</option>
+                <option value="engineering">Engineering</option>
+                <option value="operations">Operations / People</option>
+                <option value="sales">Government Sales / Marketing</option>
+              </select>
+            </div>
+            <p class="hint" id="org-hint" data-copy="blurb" aria-live="polite"></p>
+            <p class="error" id="org-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="role">What job do you want to do?</label>
+            <input id="role" name="role" type="text" maxlength="120" required autocomplete="off" aria-describedby="role-error">
+            <p class="error" id="role-error"></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" maxlength="100" required autocomplete="name" aria-describedby="name-error">
+              <p class="error" id="name-error"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" maxlength="200" required autocomplete="email" aria-describedby="email-error">
+              <p class="error" id="email-error"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="why">Why do you want to work with us?</label>
+            <p class="hint" id="why-hint" data-copy="why"></p>
+            <textarea id="why" name="why" rows="4" maxlength="1000" required placeholder="A sentence or two" aria-describedby="why-hint why-error"></textarea>
+            <p class="error" id="why-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="brag">What do you bring to the table?</label>
+            <p class="hint" id="brag-hint" data-copy="brag"></p>
+            <textarea id="brag" name="brag" rows="4" maxlength="1000" required placeholder="A sentence or two. Don&rsquo;t be humble." aria-describedby="brag-hint brag-error"></textarea>
+            <p class="error" id="brag-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="resume">Resume</label>
+            <input id="resume" name="resume" type="file" accept="application/pdf,.pdf" required aria-describedby="resume-hint resume-error">
+            <p class="hint" id="resume-hint">PDF only, up to 5 MB, no password.</p>
+            <p class="error" id="resume-error"></p>
+          </div>
+
+          <div class="hp" aria-hidden="true">
+            <label for="company_url">Leave this blank</label>
+            <input id="company_url" name="company_url" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button type="submit" id="submit">Send application</button>
+          <p class="form-status" id="form-status" role="alert"></p>
+        </form>
+
+        <div class="careers-done" id="careers-done" tabindex="-1" hidden>
+          <div class="careers-bar" aria-hidden="true"></div>
+          <h2>We got it.</h2>
+          <p>Thanks for applying. If there&rsquo;s a fit, we&rsquo;ll email you.</p>
+          <a href="/">Back to Theron</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="careers-foot">&copy; <span id="year"></span> Theron. All rights reserved.</footer>
+  <script src="careers.js?v=1"></script>
+</body>
+</html>

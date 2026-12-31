@@ -1,0 +1,104 @@
+/* Careers page. Tokens and base styles come from /css/styles.css. */
+html { scroll-snap-type: none; }
+
+.careers-header {
+  position: absolute; inset: 0 0 auto; z-index: 2;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 72px; padding: 0 max(1.25rem, 4.5vw);
+}
+.careers-contact {
+  padding: 0.625rem 1.25rem; border-radius: 2px;
+  background: var(--color-brand-blue); color: #fff;
+  font-family: var(--font-mono); font-size: var(--text-small); font-weight: 500;
+  letter-spacing: 0.06em; text-transform: uppercase;
+}
+.careers-contact:hover { background: #1A4F86; }
+
+.careers-hero {
+  display: flex; align-items: flex-end;
+  min-height: min(68svh, 44rem);
+  background:
+    linear-gradient(to top, rgb(1 17 33 / 0.72), rgb(1 17 33 / 0.12) 60%, rgb(1 17 33 / 0.38)),
+    url("/assets/images/hero-field.jpg") 60% 58% / cover no-repeat,
+    var(--color-near-black);
+  color: #fff;
+}
+.careers-hero-copy { padding: 8rem max(1.25rem, 4.5vw) max(2.5rem, 4vw); text-shadow: 0 1px 14px rgb(1 17 33 / 0.35); }
+.careers-bar { width: 2.5rem; height: 0.3125rem; margin-bottom: 1.5rem; background: var(--color-signal-orange); }
+.careers-hero h1 {
+  margin: 1rem 0 0; font-size: clamp(2.488rem, 5.14vw, 5.5rem); font-weight: 700;
+  line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance;
+}
+
+.careers-body {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(2.5rem, 7vw, 7rem);
+  padding: clamp(3rem, 6vw, 6rem) max(1.25rem, 4.5vw);
+}
+.careers-intro { align-self: start; position: sticky; top: 3rem; max-width: 32rem; }
+.careers-intro p { margin: 0 0 1.25rem; font-size: 1.1rem; line-height: 1.6; }
+.careers-intro .careers-lead {
+  color: var(--color-near-black); font-size: clamp(1.44rem, 2.1vw, 2.074rem);
+  font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; text-wrap: pretty;
+}
+.careers-places { margin: 2.25rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--color-line); }
+.careers-places dt { margin-bottom: 0.5rem; }
+.careers-places dd { margin: 0; color: var(--color-near-black); font-size: 1.1rem; font-weight: 600; }
+
+.careers-panel { max-width: 46rem; }
+.field { margin-bottom: 2rem; min-width: 0; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.25rem; }
+.field label { display: block; margin-bottom: 0.45rem; color: var(--color-near-black); font-size: 1.1rem; font-weight: 600; letter-spacing: -0.01em; }
+.field input, .field select, .field textarea {
+  display: block; width: 100%; padding: 0.8rem 0.9rem;
+  border: 1px solid rgb(1 17 33 / 0.5); border-radius: 2px;
+  background: #fff; color: var(--color-near-black); font: inherit; line-height: 1.5;
+}
+.field textarea { resize: vertical; }
+.field ::placeholder { color: rgb(1 17 33 / 0.6); opacity: 1; }
+.select-wrap { position: relative; }
+.field select { appearance: none; -webkit-appearance: none; padding-right: 2.75rem; cursor: pointer; }
+.select-wrap::after {
+  content: ""; position: absolute; right: 1.1rem; top: 50%; width: 0.55rem; height: 0.55rem;
+  border: solid var(--color-near-black); border-width: 0 2px 2px 0;
+  transform: translateY(-70%) rotate(45deg); pointer-events: none;
+}
+.field input[type="file"] { padding: 0.6rem; cursor: pointer; }
+.field input[type="file"]::file-selector-button {
+  margin-right: 0.9rem; padding: 0.45rem 0.9rem; border: 0; border-radius: 2px;
+  background: var(--color-near-black); color: #fff; font: inherit; font-size: 0.95rem; cursor: pointer;
+}
+.field :is(input, select, textarea):focus-visible,
+#submit:focus-visible, .careers-header a:focus-visible, .careers-done a:focus-visible {
+  outline: 3px solid var(--color-signal-orange); outline-offset: 2px;
+}
+.field [aria-invalid="true"] { border-color: #A3260F; }
+.hint { margin: 0.45rem 0 0.6rem; font-size: 1rem; line-height: 1.5; }
+.hint:empty, .error:empty, .form-status:empty { display: none; }
+.error, .form-status { margin: 0.45rem 0 0; color: #A3260F; font-size: 0.95rem; font-weight: 500; line-height: 1.45; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+#submit {
+  padding: 0.95rem 1.75rem; border: 0; border-radius: 2px;
+  background: var(--color-brand-blue); color: #fff; cursor: pointer;
+  font: inherit; font-weight: 600;
+}
+#submit:hover { background: #1A4F86; }
+#submit:active { background: #164472; }
+#submit:disabled { opacity: 0.65; cursor: progress; }
+.form-status { margin-top: 1rem; }
+
+.careers-done:focus { outline: none; }
+.careers-done h2 { margin: 0 0 0.75rem; color: var(--color-near-black); font-size: var(--text-h2); font-weight: 700; line-height: 1.05; letter-spacing: -0.03em; }
+.careers-done p { margin: 0 0 1.25rem; font-size: 1.1rem; }
+.careers-done a { color: var(--color-brand-blue); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.careers-foot { padding: 1.5rem max(1.25rem, 4.5vw); border-top: 1px solid var(--color-line); font-family: var(--font-mono); font-size: var(--text-small); }
+
+@media (max-width: 860px) {
+  .careers-body { grid-template-columns: minmax(0, 1fr); }
+  .careers-intro { position: static; }
+  .careers-hero { min-height: 60svh; background-position: center, 72% 58%, 0 0; }
+}
+@media (max-width: 520px) {
+  .field-row { grid-template-columns: minmax(0, 1fr); }
+  #submit { width: 100%; }
+}
