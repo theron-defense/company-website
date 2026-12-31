@@ -18,8 +18,8 @@ html { scroll-snap-type: none; }
   display: flex; align-items: flex-end;
   min-height: min(68svh, 44rem);
   background:
-    linear-gradient(to top, rgb(1 17 33 / 0.72), rgb(1 17 33 / 0.12) 60%, rgb(1 17 33 / 0.38)),
-    url("/assets/images/hero-field.jpg") 60% 58% / cover no-repeat,
+    linear-gradient(to top, rgb(1 17 33 / 0.88), rgb(1 17 33 / 0.6) 32%, rgb(1 17 33 / 0.1) 62%, rgb(1 17 33 / 0.6)),
+    url("/assets/images/careers-team.jpg") 50% 34% / cover no-repeat,
     var(--color-near-black);
   color: #fff;
 }
@@ -96,7 +96,7 @@ html { scroll-snap-type: none; }
 @media (max-width: 860px) {
   .careers-body { grid-template-columns: minmax(0, 1fr); }
   .careers-intro { position: static; }
-  .careers-hero { min-height: 60svh; background-position: center, 72% 58%, 0 0; }
+  .careers-hero { min-height: 60svh; background-position: center, 71% 34%, 0 0; }
 }
 @media (max-width: 520px) {
   .field-row { grid-template-columns: minmax(0, 1fr); }
