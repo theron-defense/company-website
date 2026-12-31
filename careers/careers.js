@@ -14,7 +14,7 @@
       blurb: 'You design it, build it, break it in the field, then make it better.',
       role: 'Controls, perception, mechanical',
       why: 'Do you want to defend the country and save lives? Is a fully autonomous turret the kind of problem you would work on for fun?',
-      brag: 'Brag about yourself. Have you designed and built a car in your garage? What about a jet engine? Do you work 12 hour days because you got lost in the sauce?'
+      brag: 'Brag about yourself. Have you designed and built a car in your garage? What about a jet engine? Do you just work extremely hard?'
     },
     operations: {
       blurb: 'You keep people, parts and plans moving so the team can build.',
